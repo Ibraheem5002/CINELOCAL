@@ -1,0 +1,12 @@
+{
+  "name": "cinelocal-web",
+  "version": "1.0.0",
+  "description": "Zero-upload P2P local video streaming with WebRTC signaling",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
